@@ -22,13 +22,13 @@ const paths = [
 export function TechBackground() {
   return (
     <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(109,40,217,0.26),transparent_24%),radial-gradient(circle_at_85%_18%,rgba(167,139,250,0.18),transparent_22%),radial-gradient(circle_at_35%_80%,rgba(139,92,246,0.18),transparent_24%),linear-gradient(180deg,rgba(15,11,45,0.95)_0%,rgba(2,6,23,1)_100%)]" />
-      <div className="absolute inset-0 bg-hero-grid bg-[size:54px_54px] opacity-[0.14]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.06),transparent_55%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(109,40,217,0.10),transparent_24%),radial-gradient(circle_at_85%_18%,rgba(167,139,250,0.12),transparent_22%),radial-gradient(circle_at_35%_80%,rgba(139,92,246,0.10),transparent_24%),linear-gradient(180deg,rgba(248,250,252,0.98)_0%,rgba(241,245,249,0.95)_100%)] dark:bg-[radial-gradient(circle_at_15%_20%,rgba(109,40,217,0.26),transparent_24%),radial-gradient(circle_at_85%_18%,rgba(167,139,250,0.18),transparent_22%),radial-gradient(circle_at_35%_80%,rgba(139,92,246,0.18),transparent_24%),linear-gradient(180deg,rgba(15,11,45,0.95)_0%,rgba(2,6,23,1)_100%)]" />
+      <div className="absolute inset-0 bg-hero-grid bg-[size:54px_54px] opacity-[0.07] dark:opacity-[0.14]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(109,40,217,0.06),transparent_55%)] dark:bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.06),transparent_55%)]" />
 
       <svg
         viewBox="0 0 1000 560"
-        className="absolute left-1/2 top-1/2 h-[120%] w-[120%] -translate-x-1/2 -translate-y-1/2 opacity-70"
+        className="absolute left-1/2 top-1/2 h-[120%] w-[120%] -translate-x-1/2 -translate-y-1/2 opacity-50 dark:opacity-70"
         aria-hidden="true"
       >
         <defs>
@@ -48,7 +48,7 @@ export function TechBackground() {
 
         {paths.map((path, index) => (
           <g key={path}>
-            <path d={path} stroke="rgba(148,163,184,0.18)" strokeWidth="1" fill="none" />
+            <path d={path} stroke="rgba(99,102,241,0.16)" strokeWidth="1" fill="none" />
             <motion.path
               d={path}
               stroke="url(#lineGradient)"
@@ -72,7 +72,7 @@ export function TechBackground() {
       {nodes.map((node) => (
         <motion.span
           key={node.id}
-          className={`absolute rounded-full bg-violet-300 shadow-[0_0_22px_rgba(167,139,250,0.85)] ${node.size}`}
+          className={`absolute rounded-full bg-violet-400 shadow-[0_0_18px_rgba(109,40,217,0.45)] dark:bg-violet-300 dark:shadow-[0_0_22px_rgba(167,139,250,0.85)] ${node.size}`}
           style={{ left: node.x, top: node.y }}
           animate={{ scale: [1, 1.8, 1], opacity: [0.35, 1, 0.35] }}
           transition={{ duration: 3.2, repeat: Infinity, delay: node.delay, ease: "easeInOut" }}
@@ -80,7 +80,7 @@ export function TechBackground() {
       ))}
 
       <motion.div
-        className="absolute inset-y-0 left-[-20%] w-[40%] bg-[linear-gradient(90deg,transparent,rgba(255,255,255,0.08),transparent)] blur-2xl"
+        className="absolute inset-y-0 left-[-20%] w-[40%] bg-[linear-gradient(90deg,transparent,rgba(109,40,217,0.08),transparent)] blur-2xl dark:bg-[linear-gradient(90deg,transparent,rgba(255,255,255,0.08),transparent)]"
         animate={{ x: ["0%", "220%"] }}
         transition={{ duration: 9, repeat: Infinity, ease: "linear" }}
       />

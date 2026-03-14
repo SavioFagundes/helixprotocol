@@ -20,8 +20,8 @@ const lineData = {
       label: "Pipeline efficiency",
       data: [45, 58, 62, 74, 81, 92],
       fill: true,
-      borderColor: "#A78BFA",
-      backgroundColor: "rgba(167, 139, 250, 0.14)",
+      borderColor: "#8B5CF6",
+      backgroundColor: "rgba(139, 92, 246, 0.14)",
       tension: 0.35,
       pointRadius: 0
     }
@@ -53,11 +53,11 @@ const options = {
   scales: {
     x: {
       grid: { display: false },
-      ticks: { color: "#CBD5E1" }
+      ticks: { color: "#64748B" }
     },
     y: {
-      grid: { color: "rgba(148, 163, 184, 0.15)" },
-      ticks: { color: "#CBD5E1" }
+      grid: { color: "rgba(148, 163, 184, 0.18)" },
+      ticks: { color: "#64748B" }
     }
   }
 };
@@ -65,20 +65,20 @@ const options = {
 export function HeroChart() {
   return (
     <div className="grid gap-4 lg:grid-cols-[1.8fr_1fr]">
-      <div className="rounded-3xl border border-white/10 bg-white/5 p-4 shadow-glow backdrop-blur">
+      <div className="rounded-3xl border border-violet-200/80 bg-white/88 p-4 shadow-xl shadow-violet-100/80 backdrop-blur dark:border-white/10 dark:bg-white/5 dark:shadow-glow">
         <div className="mb-4 flex items-center justify-between">
           <div>
-            <p className="text-sm font-medium text-white">Performance Analítica</p>
-            <p className="text-xs text-slate-400">Indicadores de pipelines, BI, cloud e dados</p>
+            <p className="text-sm font-medium text-slate-900 dark:text-white">Performance Analítica</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">Indicadores de pipelines, BI, cloud e dados</p>
           </div>
-          <span className="rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">+impacto</span>
+          <span className="rounded-full bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-500 dark:text-emerald-300">+impacto</span>
         </div>
         <div className="h-64">
           <Line data={lineData} options={options} />
         </div>
       </div>
-      <div className="rounded-3xl border border-white/10 bg-white/5 p-4 shadow-glow backdrop-blur">
-        <p className="text-sm font-medium text-white">Mix de Especialidades</p>
+      <div className="rounded-3xl border border-violet-200/80 bg-white/88 p-4 shadow-xl shadow-violet-100/80 backdrop-blur dark:border-white/10 dark:bg-white/5 dark:shadow-glow">
+        <p className="text-sm font-medium text-slate-900 dark:text-white">Mix de Especialidades</p>
         <div className="mx-auto mt-5 h-48 w-48">
           <Doughnut
             data={doughnutData}
@@ -89,7 +89,7 @@ export function HeroChart() {
             }}
           />
         </div>
-        <div className="mt-4 space-y-2 text-xs text-slate-300">
+        <div className="mt-4 space-y-2 text-xs text-slate-600 dark:text-slate-300">
           <div className="flex items-center justify-between">
             <span>ETL & Integração</span>
             <span>42%</span>
