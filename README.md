@@ -1,121 +1,128 @@
-# Portfólio de Dados - Sávio Fagundes
+# Helix Protocol
 
-Portfólio profissional desenvolvido com Next.js, React, Tailwind CSS, Framer Motion e Chart.js para apresentar atuação em Data Science, Business Intelligence, Engenharia de Dados, Cloud e Engenharia de Software.
+Helix Protocol is a browser-first sci-fi action game built with Next.js, React, and TypeScript. The project delivers a complete vertical slice: a playable combat loop, progression system, three escalating stages, a final boss encounter, and an in-page game design document that explains the product direction.
 
-## Visão geral
+## Highlights
 
-O projeto foi estruturado para comunicar:
+- Fast top-down arena combat with keyboard controls
+- Three playable phases with increasing difficulty
+- Progression through XP shards, level-ups, and stat growth
+- Boss fight with victory and defeat states
+- HUD with health, energy, XP, score, and mission feedback
+- Stylized placeholder visuals made entirely with CSS
+- Production build validated with Next.js
 
-- posicionamento profissional em Data Science, BI e Engenharia de Dados
-- experiência com Python, SQL, Power BI, ETL, AWS, Spark e Data Governance
-- projetos orientados a impacto, modernização digital e suporte à decisão
-- certificações com links públicos para credenciais no LinkedIn
-- identidade visual tech com fundo interativo e animações suaves
+## Gameplay
 
-## Stack
+You control Lyra Voss, an orbital defense agent sent to retake the Helix energy districts after a central AI goes rogue.
+
+Core loop:
+
+1. Move through the arena and avoid enemy contact.
+2. Fire pulse shots at the nearest threat.
+3. Use the magnetic burst to clear pressure at short range.
+4. Collect XP fragments dropped by enemies.
+5. Level up and survive until the boss is defeated.
+
+## Controls
+
+| Action | Keys |
+| --- | --- |
+| Move | `WASD` or arrow keys |
+| Shoot | `Space` |
+| Magnetic pulse | `E` or `Shift` |
+| Pause | `P` |
+| Start / restart | `Enter` |
+
+## Tech Stack
 
 - Next.js 14
 - React 18
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Chart.js
+- TypeScript 5
+- PostCSS
+- Tailwind CSS tooling for stylesheet pipeline compatibility
 
-## Estrutura do projeto
+## Project Structure
 
 ```text
 .
-|-- components/
-|-- data/
-|-- hooks/
 |-- pages/
-|-- public/
+|   |-- _app.tsx
+|   `-- index.tsx
 |-- styles/
+|   `-- globals.css
+|-- next.config.js
 |-- package.json
+|-- postcss.config.js
 |-- tailwind.config.js
-|-- tsconfig.json
+`-- tsconfig.json
 ```
 
-## Como instalar
+## Local Development
 
-Clone o repositório:
+### Prerequisites
 
-```bash
-git clone https://github.com/SavioFagundes/portfoliodados.git
-cd portfoliodados
-```
+- Node.js 20 or newer
+- npm 10 or newer
 
-Instale as dependências:
+### Install
 
 ```bash
 npm install
 ```
 
-## Como visualizar localmente
-
-Inicie o servidor de desenvolvimento:
+### Run locally
 
 ```bash
 npm run dev
 ```
 
-Depois abra no navegador:
+Open [http://localhost:3000](http://localhost:3000).
 
-```text
-http://localhost:3000
-```
-
-Se a porta `3000` estiver ocupada, o Next.js usará outra porta automaticamente, por exemplo `3001` ou `3002`.
-
-## Como gerar build de produção
+### Production build
 
 ```bash
 npm run build
 npm run start
 ```
 
-## Onde editar o conteúdo
+## Scripts
 
-Os textos, links e certificações ficam centralizados em:
+- `npm run dev`: starts the local Next.js development server
+- `npm run build`: creates the optimized production build
+- `npm run start`: serves the production build
+- `npm run lint`: runs the Next.js lint command
 
-- `data/portfolioData.ts`
+## Design Notes
 
-As principais seções ficam em:
+- Genre: top-down action with light RPG progression
+- Platform: web desktop
+- Visual style: retro sci-fi neon with CSS-based placeholder art
+- Audio direction: tense synthwave and mechanical combat effects
+- Performance target: smooth play on modern Chromium-based browsers
 
-- `components/HeroSection.tsx`
-- `components/AboutSection.tsx`
-- `components/StackSection.tsx`
-- `components/ProjectsSection.tsx`
-- `components/ArchitectureSection.tsx`
-- `components/ExperienceSection.tsx`
-- `components/CertificationsSection.tsx`
-- `components/ContactSection.tsx`
+## Versioning and Repository Hygiene
 
-## Personalização rápida
+This repository was cleaned to focus only on the Helix Protocol game:
 
-Edite `data/portfolioData.ts` para atualizar:
+- removed legacy portfolio components and data files
+- excluded local IDE and nested-project artifacts from version control
+- preserved a minimal, game-focused structure
+- updated metadata and dependency scope to match the current product
 
-- nome e headline profissional
-- links de contato
-- experiências e projetos
-- certificações
-- palavras-chave de SEO
+## Deployment
 
-## Certificações
-
-A seção de certificações foi configurada para abrir as credenciais diretamente no LinkedIn em nova aba.
-
-## Deploy
-
-O projeto está pronto para deploy em plataformas como:
+The project is ready for deployment on platforms that support Next.js, such as:
 
 - Vercel
 - Netlify
 
-Para Vercel, basta importar o repositório e usar a configuração padrão de projeto Next.js.
+For Vercel, import the repository and keep the default Next.js settings.
 
-## Observações
+## Future Improvements
 
-- O modo escuro está habilitado com alternância no topo da interface.
-- O fundo do hero usa uma ambientação visual interativa com nós e conexões animadas.
-- O conteúdo foi adaptado para refletir o posicionamento profissional de Sávio Fagundes.
+- Add sound effects and music playback
+- Introduce persistent upgrades and save data
+- Replace CSS placeholders with sprite sheets
+- Expand enemy behavior and boss patterns
+- Add touch-friendly controls for mobile web
